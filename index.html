@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Anusha ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 120px;
+    }
+    h1 {
+      color: #b00020;
+      font-size: 36px;
+    }
+    p {
+      font-size: 22px;
+    }
+    button {
+      font-size: 22px;
+      padding: 15px 35px;
+      margin: 20px;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+    .yes {
+      background: #b00020;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Hey Anusha 😌❤️</h1>
+  <p>I won’t waste your time…</p>
+
+  <h1>Will you be my Valentine? 💘</h1>
+
+  <button class="yes" onclick="surprise()">YES 💖</button>
+
+  <!-- Romantic song -->
+  <audio id="song">
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function surprise() {
+      document.getElementById("song").play();
+
+      document.body.innerHTML = `
+        <h1>🎉 SURPRISE 🎉</h1>
+        <p>Anusha, you just made my day ❤️</p>
+        <p>You’re officially my Valentine 😍</p>
+        <p>Unlimited love ✔️</p>
+        <p>Bad jokes ✔️</p>
+        <p>Stealing your fries ✔️🍟</p>
+        <h1>Happy Valentine’s Day 💕</h1>
+      `;
+    }
+  </script>
+</body>
+</html>
